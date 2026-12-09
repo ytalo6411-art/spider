@@ -1,0 +1,32 @@
+{
+  "comment": "Shared 2D rig. Local space: +X forward (eyes), +Y right side of the animal. Preview and Godot must use these numbers.",
+  "body": {
+    "file": "body.png",
+    "pivot_u": 0.70,
+    "pivot_v": 0.50
+  },
+  "sprites": {
+    "upper": "leg_upper.png",
+    "mid": "leg_mid.png",
+    "tip": "leg_tip.png",
+    "palp": "palp.png"
+  },
+  "body_display_width": 96,
+  "femur": 30,
+  "tibia": 24,
+  "tarsus": 14,
+  "reach_mul": 0.86,
+  "hip_min": 0.22,
+  "hip_max": 2.82,
+  "body_radius": 22,
+  "legs": [
+    {"name": "L1", "side": -1, "group": "A", "attach": [16, -14], "yaw": -0.48},
+    {"name": "L2", "side": -1, "group": "B", "attach": [5, -19], "yaw": -1.18},
+    {"name": "L3", "side": -1, "group": "A", "attach": [-8, -17], "yaw": -2.05},
+    {"name": "L4", "side": -1, "group": "B", "attach": [-17, -12], "yaw": -2.58},
+    {"name": "R1", "side": 1, "group": "B", "attach": [16, 14], "yaw": 0.48},
+    {"name": "R2", "side": 1, "group": "A", "attach": [5, 19], "yaw": 1.18},
+    {"name": "R3", "side": 1, "group": "B", "attach": [-8, 17], "yaw": 2.05},
+    {"name": "R4", "side": 1, "group": "A", "attach": [-17, 12], "yaw": 2.58}
+  ]
+}

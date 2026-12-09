@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Umbra — prévia 2D</title>
+  <link rel="stylesheet" href="./style.css?v=4" />
+</head>
+<body>
+  <div id="desktop" aria-hidden="true">
+    <div class="wallpaper"></div>
+    <div class="win editor">
+      <div class="title"><i></i><i></i><i></i><span>umbra.gd — editor</span></div>
+      <pre>class_name SpiderLeg
+func update_leg(delta):
+    ik.solve(origin, foot)
+    apply_chain(bones)</pre>
+    </div>
+    <div class="win nest">
+      <div class="title"><i></i><i></i><i></i><span>ninho</span></div>
+      <p>Umbra minuta · nível 1</p>
+      <p class="muted">Curiosa · Exploradora</p>
+    </div>
+  </div>
+  <canvas id="view"></canvas>
+  <header id="hud">
+    <div>
+      <p class="kicker">prévia 2D · ilustração</p>
+      <h1>Umbra minuta</h1>
+      <p class="sub">Ilustração 2D · oito pernas com IK limitado · a mesma aranha do Godot</p>
+    </div>
+    <div class="badges">
+      <span id="state">despertando</span>
+      <span id="hint">mova o cursor · ela observa</span>
+    </div>
+  </header>
+  <div id="desk-chrome">
+    <div class="panel">
+      <span class="mint">●</span>
+      <span>Menu</span>
+      <span class="clock" id="clock">00:00</span>
+    </div>
+  </div>
+  <p id="foot">Arraste a aranha · teclas 1–8: idle, esquerda, direita, giro, correr, salto, arrasto, subir</p>
+  <script type="module" src="./main.js?v=4"></script>
+</body>
+</html>

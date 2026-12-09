@@ -1,0 +1,21 @@
+{
+  "overlay_mode": "auto",
+  "always_on_top": true,
+  "spider_visible": true,
+  "ai_paused": false,
+  "sound_enabled": true,
+  "master_volume": 0.45,
+  "screen_sense": false,
+  "auto_hide_fullscreen": true,
+  "insect_interval_min": 10,
+  "insect_interval_max": 20,
+  "max_insects": 3,
+  "quality": "medium",
+  "target_fps": 30,
+  "idle_fps": 12,
+  "hidden_fps": 6,
+  "particles": 180,
+  "show_tray_widget": true,
+  "spider_name": "Umbra",
+  "hide_until": 0
+}
