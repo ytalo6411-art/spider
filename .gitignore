@@ -1,0 +1,22 @@
+.godot/
+.import/
+*.translation
+export/
+build/
+*.AppImage
+*.exe
+*.pck
+*.zip
+.DS_Store
+Thumbs.db
+*.tmp
+__pycache__/
+.venv/
+node_modules/
+preview/node_modules/
+user://
+*.log
+Unselected files/
+preview/qa/
+preview/package-lock.json
+preview/package.json

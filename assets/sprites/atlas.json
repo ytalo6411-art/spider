@@ -1,0 +1,67 @@
+{
+  "ceph.png": {
+    "file": "res://assets/sprites/ceph.png",
+    "w": 617,
+    "h": 593
+  },
+  "abdomen.png": {
+    "file": "res://assets/sprites/abdomen.png",
+    "w": 666,
+    "h": 395
+  },
+  "coxa.png": {
+    "file": "res://assets/sprites/coxa.png",
+    "w": 1031,
+    "h": 684
+  },
+  "femur.png": {
+    "file": "res://assets/sprites/femur.png",
+    "w": 1055,
+    "h": 336
+  },
+  "tibia.png": {
+    "file": "res://assets/sprites/tibia.png",
+    "w": 1154,
+    "h": 338
+  },
+  "tarsus.png": {
+    "file": "res://assets/sprites/tarsus.png",
+    "w": 1031,
+    "h": 203
+  },
+  "palp.png": {
+    "file": "res://assets/sprites/palp.png",
+    "w": 1279,
+    "h": 325
+  },
+  "insect_vineta.png": {
+    "file": "res://assets/sprites/insect_vineta.png",
+    "w": 1264,
+    "h": 589
+  },
+  "insect_nebula.png": {
+    "file": "res://assets/sprites/insect_nebula.png",
+    "w": 1169,
+    "h": 705
+  },
+  "insect_cinder.png": {
+    "file": "res://assets/sprites/insect_cinder.png",
+    "w": 781,
+    "h": 678
+  },
+  "insect_dustwing.png": {
+    "file": "res://assets/sprites/insect_dustwing.png",
+    "w": 1054,
+    "h": 813
+  },
+  "insect_lampyr.png": {
+    "file": "res://assets/sprites/insect_lampyr.png",
+    "w": 1264,
+    "h": 589
+  },
+  "shadow.png": {
+    "file": "res://assets/sprites/shadow.png",
+    "w": 256,
+    "h": 140
+  }
+}

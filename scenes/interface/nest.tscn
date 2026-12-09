@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/interface/nest.gd" id="1"]
+
+[node name="Nest" type="Window"]
+title = "Ninho — Umbra"
+initial_position = 2
+size = Vector2i(940, 660)
+unresizable = false
+always_on_top = true
+script = ExtResource("1")
